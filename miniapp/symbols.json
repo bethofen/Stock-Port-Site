@@ -1,0 +1,119 @@
+{
+  "portfolios": [
+    {
+      "name": "beatking",
+      "currency": "USD",
+      "type": "stock"
+    }
+  ],
+  "default": "beatking",
+  "held": [
+    "NVO",
+    "UHS",
+    "FDS",
+    "CRM",
+    "AMZN",
+    "INTU",
+    "SPSC",
+    "LRN"
+  ],
+  "held_by_portfolio": {
+    "beatking": [
+      "NVO",
+      "UHS",
+      "FDS",
+      "CRM",
+      "AMZN",
+      "INTU",
+      "SPSC",
+      "LRN"
+    ]
+  },
+  "watch": [
+    "COM7.BK",
+    "MBK.BK",
+    "TOA.BK",
+    "SIS.BK",
+    "MOSHI.BK",
+    "SISB.BK",
+    "AMATA.BK",
+    "KCG.BK",
+    "CREDIT.BK",
+    "FIX",
+    "LDOS",
+    "STRL",
+    "NVDA",
+    "AFYA",
+    "HRB",
+    "PRDO",
+    "TSM",
+    "AEM",
+    "HMY",
+    "HIG",
+    "SLDE",
+    "TME"
+  ],
+  "sizing": {
+    "beatking": {
+      "currency": "USD",
+      "as_of": "2026-10-28",
+      "cash_available": 98.8,
+      "max_new_buy_amt": 98.8,
+      "size_starter_amt": 14.76,
+      "size_normal_amt": 36.9,
+      "size_high_amt": 73.79,
+      "min_order_amt": 10.0
+    }
+  },
+  "plans": {
+    "CRM": {
+      "date": "2026-12-04",
+      "view": "SELL",
+      "score": 28.0,
+      "stop": 205.0
+    },
+    "INTU": {
+      "date": "2026-12-04",
+      "view": "SELL",
+      "score": 30.0,
+      "stop": 318.0
+    },
+    "FDS": {
+      "date": "2026-12-04",
+      "view": "TRIM",
+      "score": 64.0,
+      "stop": 310.0
+    },
+    "UHS": {
+      "date": "2026-12-04",
+      "view": "HOLD",
+      "score": 50.0,
+      "stop": 168.0
+    },
+    "NVO": {
+      "date": "2026-12-04",
+      "view": "HOLD",
+      "score": 57.0,
+      "stop": 38.0
+    },
+    "LRN": {
+      "date": "2026-12-04",
+      "view": "HOLD",
+      "score": 55.0,
+      "stop": 74.0
+    },
+    "SPSC": {
+      "date": "2026-12-04",
+      "view": "HOLD",
+      "score": 44.0,
+      "stop": 79.0
+    },
+    "AMZN": {
+      "date": "2026-12-04",
+      "view": "HOLD",
+      "score": 66.0,
+      "stop": 238.0
+    }
+  },
+  "generated_at": "2026-12-05T04:41:13+00:00"
+}
