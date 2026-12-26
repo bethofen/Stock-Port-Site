@@ -1,0 +1,88 @@
+{
+  "portfolios": [
+    {
+      "name": "beatking",
+      "currency": "USD",
+      "type": "stock"
+    }
+  ],
+  "default": "beatking",
+  "held": [
+    "NVO",
+    "UHS",
+    "FDS",
+    "CRM",
+    "AMZN",
+    "INTU",
+    "SPSC",
+    "LRN"
+  ],
+  "held_by_portfolio": {
+    "beatking": [
+      "NVO",
+      "UHS",
+      "FDS",
+      "CRM",
+      "AMZN",
+      "INTU",
+      "SPSC",
+      "LRN"
+    ]
+  },
+  "watch": [
+    "MOSHI.BK",
+    "SISB.BK",
+    "AMATA.BK",
+    "KCG.BK",
+    "CREDIT.BK",
+    "COM7.BK",
+    "MBK.BK",
+    "KLINIQ.BK",
+    "SAWAD.BK",
+    "DMT.BK",
+    "TOA.BK",
+    "SIS.BK",
+    "AEM",
+    "HMY",
+    "HIG",
+    "SLDE",
+    "TME",
+    "FIX",
+    "DRD",
+    "B",
+    "MSFT",
+    "NFLX",
+    "NVDA",
+    "AFYA",
+    "ALL",
+    "KNSL",
+    "GFI",
+    "WDAY",
+    "UNTY",
+    "TAL",
+    "TIMB",
+    "ORRF",
+    "OBT",
+    "VCTR",
+    "EDU",
+    "USLM",
+    "PRDO",
+    "RNG",
+    "HUBS",
+    "GMED"
+  ],
+  "sizing": {
+    "beatking": {
+      "currency": "USD",
+      "as_of": "2026-10-28",
+      "cash_available": 98.8,
+      "max_new_buy_amt": 98.8,
+      "size_starter_amt": 14.76,
+      "size_normal_amt": 36.9,
+      "size_high_amt": 73.79,
+      "min_order_amt": 10.0
+    }
+  },
+  "plans": {},
+  "generated_at": "2026-12-26T03:18:14+00:00"
+}
